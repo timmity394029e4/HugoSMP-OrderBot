@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "hugosmp_orderbot",
+  "version": "1.0.0",
+  "name": "HugoSMP OrderBot",
+  "description": "Order assistant for HugoSMP",
+  "authors": ["timmity394029e4"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "de.hugosmp.orderbot.OrderBot"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
